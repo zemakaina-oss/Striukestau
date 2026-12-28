@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="marco-mark-dark.png">
 <meta property="og:site_name" content="Marco Group">
 <meta property="og:type" content="website">
-<meta property="og:image" content="marco-logo-dark.png">
+<meta property="og:image" content="https://striukestau.lt/marco-logo-dark.png">
 <meta property="og:title" content="Striukės ir darbo rūbai su logotipu įmonėms — Marco Group">
 <meta property="og:description" content="14 striukių / darbo rūbų modelių jūsų įmonės komandai — su logotipu arba be jo. Pavasario/Rudens ir Žiemos kolekcijos, nuo 5 vienetų.">
 <link rel="canonical" href="https://striukestau.lt/kolekcija">
@@ -127,7 +127,9 @@ document.querySelectorAll('.season-tab').forEach(btn => {
 });
 
 const params = new URLSearchParams(window.location.search);
-const initialSeason = params.get('season') === 'ziema' ? 'ziema' : 'pavasaris-ruduo';
+const month = new Date().getMonth();
+const defaultSeason = (month >= 10 || month <= 1) ? 'ziema' : 'pavasaris-ruduo';
+const initialSeason = params.get('season') === 'ziema' ? 'ziema' : (params.get('season') === 'pavasaris-ruduo' ? 'pavasaris-ruduo' : defaultSeason);
 selectSeason(initialSeason, false);
 </script>
 

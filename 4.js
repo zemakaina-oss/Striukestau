@@ -28,6 +28,9 @@ document.getElementById('pd-season').textContent = SEASONS[product.season];
   }
   canonicalEl.setAttribute('href', pageUrl);
 
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute('content', product.name + ' su jūsų įmonės logotipu. Kaina nuo ' + Math.min.apply(null, product.tiers.map(function(t){ return t.price; })) + ' €/vnt. pagal kiekį, užsakymai nuo 5 vnt., logotipo spauda nuo 6 €. Nemokamas pristatymas visoje Lietuvoje.');
+
   const ogTitle = document.querySelector('meta[property="og:title"]');
   if (ogTitle) ogTitle.setAttribute('content', product.name + ' su logotipu — Marco Group');
 

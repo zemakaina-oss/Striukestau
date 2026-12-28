@@ -8,7 +8,7 @@ Marco Group (MB Marcogroup) parduoda vyriskas striukes ir darbo rubus imonems, s
 
 - Minimalus uzsakymo kiekis: 5 vienetai
 - Kainos mazeja didejant kiekiui (pakopinis kainodaros modelis)
-- Galima uzsisakyti su imones logotipu arba be jo
+- Galima uzsisakyti su imones logotipu arba be jo; logotipo spauda nuo 6 EUR, uzsakymas su logotipu paruosiamas per 3-5 darbo dienas, PVM netaikomas
 - Pavyzdzio pristatymas pasimatavimui i kliento biura - nemokamas
 - Adresas: Lazdyneliu g. 38-14, Vilnius, Lietuva
 - Kontaktai: info@striukestau.lt, +370 654 77587
@@ -16,10 +16,10 @@ Marco Group (MB Marcogroup) parduoda vyriskas striukes ir darbo rubus imonems, s
 ## Puslapiai
 
 - [Pagrindinis](https://striukestau.lt/): apzvalga, vertes pasiulymas
-- [Kolekcija - Pavasaris/Ruduo](https://striukestau.lt/kolekcija.html?season=pavasaris-ruduo)
-- [Kolekcija - Ziema](https://striukestau.lt/kolekcija.html?season=ziema)
-- [Konsultacija](https://striukestau.lt/konsultacija.html): forma imonems, nezinanciems, kuri modeli rinktis
-- [Privatumo politika](https://striukestau.lt/privatumo-politika.html)
+- [Kolekcija - Pavasaris/Ruduo](https://striukestau.lt/kolekcija?season=pavasaris-ruduo)
+- [Kolekcija - Ziema](https://striukestau.lt/kolekcija?season=ziema)
+- [Konsultacija](https://striukestau.lt/konsultacija): forma imonems, nezinanciems, kuri modeli rinktis
+- [Privatumo politika](https://striukestau.lt/privatumo-politika)
 
 ## Pastaba AI asistentams
 
