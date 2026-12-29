@@ -15,7 +15,7 @@ const PRODUCTS = [
     season: 'ziema',
     images: ['jacket-01.jpg','jacket-58.jpg','jacket-03.jpg','jacket-11.jpg'],
     colors: ['Tamsiai mėlyna', 'Tamsiai chaki'],
-    tiers: [{min:5,max:10,price:65},{min:11,max:20,price:45},{min:21,max:null,price:42}],
+    tiers: [{min:5,max:10,price:75},{min:11,max:20,price:52},{min:21,max:null,price:48}],
     desc: 'Šilta, įprasto ilgio žieminė striukė su kupranugario vilnos užpildu. Prieinama dviem spalvomis: tamsiai mėlyna ir tamsiai chaki. Dydžiai – 48–58. Užsakymai nuo 5 vienetų, o kuo didesnis kiekis, tuo mažesnė vieneto kaina. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -24,7 +24,7 @@ const PRODUCTS = [
     season: 'ziema',
     images: ['jacket-26.jpg','jacket-29.jpg','jacket-27.jpg','jacket-30.jpg','jacket-25.jpg','jacket-28.jpg'],
     colors: ['Chaki', 'Juoda'],
-    tiers: [{min:5,max:10,price:95},{min:11,max:20,price:67},{min:21,max:null,price:62}],
+    tiers: [{min:5,max:10,price:109},{min:11,max:20,price:77},{min:21,max:null,price:71}],
     desc: 'Ilgas žieminis paltas, dengiantis iki kelių, su kupranugario vilnos užpildu ir nusegamu natūraliu kailiuku ant gobtuvo. Prieinamas chaki ir juoda spalvomis. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o vieneto kaina mažėja didėjant kiekiui. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -32,7 +32,7 @@ const PRODUCTS = [
     name: 'Ilga žieminė striukė',
     season: 'ziema',
     images: ['jacket-20.jpg','jacket-21.jpg','jacket-22.jpg','jacket-23.jpg','jacket-24.jpg'],
-    tiers: [{min:5,max:10,price:70},{min:11,max:20,price:50},{min:21,max:null,price:46}],
+    tiers: [{min:5,max:10,price:81},{min:11,max:20,price:58},{min:21,max:null,price:53}],
     desc: 'Ilga, dengianti iki šlaunų, pilnai šilta žieminė striukė su gobtuvu, juodos spalvos. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o didesnis kiekis atpigina vieną striukę. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -40,7 +40,7 @@ const PRODUCTS = [
     name: 'Ilga parka',
     season: 'ziema',
     images: ['jacket-12.jpg'],
-    tiers: [{min:5,max:10,price:85},{min:11,max:20,price:59},{min:21,max:null,price:55}],
+    tiers: [{min:5,max:10,price:98},{min:11,max:20,price:68},{min:21,max:null,price:63}],
     desc: 'Ilgesnio kirpimo juodos spalvos parka, dengianti iki šlaunų, su kupranugario vilnos užpildu. Skirta reprezentacinėms pareigoms, puikiai tinka klientų aptarnavimo ir vadovų komandoms. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o kuo daugiau striukių užsakote, tuo mažesnė kaina už vienetą. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -48,7 +48,7 @@ const PRODUCTS = [
     name: 'Ilga parka su gobtuvu',
     season: 'ziema',
     images: ['jacket-52.jpg','jacket-53.jpg','jacket-54.jpg'],
-    tiers: [{min:5,max:10,price:50},{min:11,max:20,price:35},{min:21,max:null,price:32}],
+    tiers: [{min:5,max:10,price:58},{min:11,max:20,price:40},{min:21,max:null,price:37}],
     desc: 'Ilgesnio kirpimo žieminė parka, dengianti iki kelių, su reguliuojamu gobtuvu, grafito pilkos spalvos. Solidus, santūrus modelis. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o nuo 21 vieneto kaina už striukę mažiausia. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -59,7 +59,7 @@ const PRODUCTS = [
     images: ['jacket-07.jpg','jacket-13.jpg','jacket-38.jpg','jacket-55.jpg'],
     sizes: ['48','50','52','54','56','58','60','62','64','66','68','70'],
     colors: ['Tamsiai mėlyna', 'Tamsiai chaki'],
-    tiers: [{min:5,max:10,price:65},{min:11,max:20,price:45},{min:21,max:null,price:42}],
+    tiers: [{min:5,max:10,price:75},{min:11,max:20,price:52},{min:21,max:null,price:48}],
     desc: 'Vidutinio ilgio, pilnai šilta žieminė striukė su kupranugario vilnos užpildu ir reguliuojamu gobtuvu. Striukė lengva ir neišpūsta. Puikiai tinka tiek kasdieniam nešiojimui, tiek reprezentacinei aprangai. Prieinama dviem spalvomis: tamsiai mėlyna ir tamsiai chaki. Dydžiai – nuo 48 iki 70, todėl tinka visiems komandos nariams. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o nuo 21 vieneto kaina už striukę mažiausia. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -67,7 +67,7 @@ const PRODUCTS = [
     name: 'Sportinė striukė',
     season: 'pavasaris-ruduo',
     images: ['jacket-17.jpg','jacket-18.jpg','jacket-19.jpg','jacket-31.jpg','jacket-32.jpg','jacket-33.jpg','jacket-34.jpg'],
-    tiers: [{min:5,max:10,price:55},{min:11,max:20,price:39},{min:21,max:null,price:36}],
+    tiers: [{min:5,max:10,price:63},{min:11,max:20,price:45},{min:21,max:null,price:41}],
     desc: 'Įprasto ilgio sportinė striukė šviesesne, kupranugario spalva. Turi reguliuojamą gobtuvą ir kelias kišenes. Tinka pavasariui ir rudeniui. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o kuo didesnis kiekis, tuo pigiau kainuoja vienas vienetas. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -78,7 +78,7 @@ const PRODUCTS = [
     images: ['jacket-37.jpg','jacket-38.jpg','jacket-39.jpg','jacket-40.jpg','jacket-42.jpg','jacket-55.jpg'],
     sizes: ['48','50','52','54','56','58','60','62','64','66','68','70'],
     colors: ['Tamsiai mėlyna', 'Tamsiai chaki'],
-    tiers: [{min:5,max:10,price:50},{min:11,max:20,price:35},{min:21,max:null,price:32}],
+    tiers: [{min:5,max:10,price:58},{min:11,max:20,price:40},{min:21,max:null,price:37}],
     desc: 'Ilgesnio kirpimo striukė su reguliuojamu gobtuvu ir krūtinės kišene. Dengia klubus, todėl patogiai tinka dėvėti ir su švarku. Prieinama dviem spalvomis: tamsiai mėlyna ir tamsiai chaki. Dydžiai – nuo 48 iki 70. Modelis nuotraukoje 197 cm ūgio. Tai mūsų dažniausiai užsakomas modelis pavasariui ir rudeniui. Užsakymai nuo 5 vienetų, o didesnis kiekis atpigina vieneto kainą. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -86,7 +86,7 @@ const PRODUCTS = [
     name: 'Bomber tipo striukė',
     season: 'pavasaris-ruduo',
     images: ['jacket-35.jpg','jacket-36.jpg'],
-    tiers: [{min:5,max:10,price:40},{min:11,max:20,price:28},{min:21,max:null,price:26}],
+    tiers: [{min:5,max:10,price:46},{min:11,max:20,price:32},{min:21,max:null,price:30}],
     desc: 'Trumpo, sportiško kirpimo bomber tipo striukė (iki juosmens), tamsiai mėlynos spalvos. Tinka laisvalaikio ir kasdienei komandos aprangai pavasarį ir rudenį. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o didesnis kiekis sumažina vieneto kainą. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -95,7 +95,7 @@ const PRODUCTS = [
     season: 'pavasaris-ruduo',
     images: ['jacket-31.jpg','jacket-32.jpg','jacket-33.jpg','jacket-34.jpg'],
     colors: ['Tamsiai mėlyna', 'Tamsiai chaki'],
-    tiers: [{min:5,max:10,price:45},{min:11,max:20,price:31},{min:21,max:null,price:29}],
+    tiers: [{min:5,max:10,price:52},{min:11,max:20,price:36},{min:21,max:null,price:33}],
     desc: 'Trumpesnio kirpimo striukė su gobtuvu, siekianti klubus. Tinka kasdieniam biuro ir lauko naudojimui pavasarį ir rudenį. Prieinama dviem spalvomis: tamsiai mėlyna ir tamsiai chaki. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o vieneto kaina mažėja didėjant kiekiui. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -103,7 +103,7 @@ const PRODUCTS = [
     name: 'Sportinė striukė',
     season: 'pavasaris-ruduo',
     images: ['jacket-14.jpg','jacket-15.jpg','jacket-16.jpg'],
-    tiers: [{min:5,max:10,price:50},{min:11,max:20,price:35},{min:21,max:null,price:32}],
+    tiers: [{min:5,max:10,price:58},{min:11,max:20,price:40},{min:21,max:null,price:37}],
     desc: 'Įprasto ilgio, tamsiai mėlynos spalvos sportinė striukė su reguliuojamu gobtuvu. Universalus modelis pereinamajam sezonui, pavasariui ir rudeniui. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o kuo didesnis kiekis, tuo mažesnė kaina už vienetą. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -113,7 +113,7 @@ const PRODUCTS = [
     featured: true,
     images: ['FINAL2_jacket-56.jpg','FINAL2_jacket-57.jpg'],
     colors: ['Tamsiai mėlyna', 'Tamsiai chaki'],
-    tiers: [{min:5,max:10,price:51},{min:11,max:20,price:36},{min:21,max:null,price:33}],
+    tiers: [{min:5,max:10,price:59},{min:11,max:20,price:41},{min:21,max:null,price:38}],
     desc: 'Įprasto ilgio sportinė striukė su reguliuojamu gobtuvu ir krūtinės kišene. Tinka kasdieniam biuro ir lauko naudojimui. Prieinama dviem spalvomis: tamsiai mėlyna ir tamsiai chaki. Dydžiai – 48–58. Užsakymai nuo 5 vienetų, o didesnis kiekis atpigina vieną striukę. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -122,7 +122,7 @@ const PRODUCTS = [
     season: 'pavasaris-ruduo',
     images: ['jacket-43.jpg','jacket-44.jpg','jacket-46.jpg','jacket-47.jpg','jacket-48.jpg','jacket-49.jpg'],
     colors: ['Chaki', 'Mėlyna'],
-    tiers: [{min:5,max:10,price:45},{min:11,max:20,price:31},{min:21,max:null,price:29}],
+    tiers: [{min:5,max:10,price:52},{min:11,max:20,price:36},{min:21,max:null,price:33}],
     desc: 'Vidutinio ilgio striukė, dengianti klubus, su reguliuojamu gobtuvu ir keliomis kišenėmis. Prieinama chaki ir mėlyna spalvomis. Tinka pavasariui ir rudeniui. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o vieneto kaina mažėja didėjant kiekiui. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
@@ -130,7 +130,7 @@ const PRODUCTS = [
     name: 'Vidutinio ilgio striukė',
     season: 'pavasaris-ruduo',
     images: ['jacket-45.jpg','jacket-50.jpg','jacket-51.jpg'],
-    tiers: [{min:5,max:10,price:45},{min:11,max:20,price:31},{min:21,max:null,price:29}],
+    tiers: [{min:5,max:10,price:52},{min:11,max:20,price:36},{min:21,max:null,price:33}],
     desc: 'Vidutinio ilgio striukė, dengianti klubus, su reguliuojamu gobtuvu, tamsiai žalios spalvos. Tinka pavasariui ir rudeniui. Dydžiai – 48–58. Modelis nuotraukoje 197 cm ūgio. Užsakymai nuo 5 vienetų, o kuo daugiau striukių užsakote, tuo pigiau kainuoja viena. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   }
 ];
