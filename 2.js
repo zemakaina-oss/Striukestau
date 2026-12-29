@@ -77,9 +77,9 @@ const PRODUCTS = [
     featured: true,
     images: ['jacket-37.jpg','jacket-38.jpg','jacket-39.jpg','jacket-40.jpg','jacket-42.jpg','jacket-55.jpg'],
     sizes: ['48','50','52','54','56','58','60','62','64','66','68','70'],
-    colors: ['Tamsiai mėlyna', 'Tamsiai chaki'],
+    colors: ['Juoda', 'Tamsiai mėlyna', 'Tamsiai chaki'],
     tiers: [{min:5,max:10,price:58},{min:11,max:20,price:46},{min:21,max:30,price:39},{min:31,max:null,price:35}],
-    desc: 'Ilgesnio kirpimo striukė su reguliuojamu gobtuvu ir krūtinės kišene. Dengia klubus, todėl patogiai tinka dėvėti ir su švarku. Prieinama dviem spalvomis: tamsiai mėlyna ir tamsiai chaki. Dydžiai – nuo 48 iki 70. Modelis nuotraukoje 197 cm ūgio. Tai mūsų dažniausiai užsakomas modelis pavasariui ir rudeniui. Užsakymai nuo 5 vienetų, o didesnis kiekis atpigina vieneto kainą. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
+    desc: 'Ilgesnio kirpimo striukė su reguliuojamu gobtuvu ir krūtinės kišene. Dengia klubus, todėl patogiai tinka dėvėti ir su švarku. Prieinama trimis spalvomis: juoda, tamsiai mėlyna ir tamsiai chaki. Dydžiai – nuo 48 iki 70. Modelis nuotraukoje 197 cm ūgio. Tai mūsų dažniausiai užsakomas modelis pavasariui ir rudeniui. Užsakymai nuo 5 vienetų, o didesnis kiekis atpigina vieneto kainą. Galime uždėti Jūsų įmonės logotipą, pristatymas visoje Lietuvoje nemokamas.'
   },
   {
     id: 'p09',
